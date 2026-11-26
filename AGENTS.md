@@ -5,10 +5,10 @@
 ## 원본과 저장 구조
 
 - 상세 학습·답안·채점의 원본은 [Notion 31일 취업준비](https://app.notion.com/p/40c0776638c181cbb6f5c220d5f6a555)이며, GitHub에는 Markdown 기록을 남긴다.
-- 기존 루트 파일 구조를 유지한다. 학습 파일은 `YYYY-MM-DD_DayNN_주제.md`로 루트에 추가한다. 날짜는 최초 동기화일이며 실제 학습 날짜는 본문에 원문 기준으로 기록한다.
+- 기존 루트 파일 구조를 유지한다. 학습 파일은 `YYYY-MM-DD_DayNN_주제.md`로 루트에 추가한다. 파일명 날짜는 일차별 기록 날짜이며, Day18을 `2026-11-26`으로 두고 Day 번호에 따라 평일 단위로 계산한다. 실제 학습 날짜는 본문에 원문 기준으로 기록한다.
 - 같은 Day가 이미 있으면 파일명과 경로를 유지하고 해당 파일만 최소 수정한다. 동일 Day의 새 파일을 중복 생성하지 않는다.
 - Day07은 SSAFY 연계 심화 복습, Day08은 기존 Day07의 DB/JPA 과정이다. 현재 31일 과정 번호를 기준으로 매칭한다.
-- 기존 `2026-11-19_검사 이력 API 구현.md`는 Day09~17 요약 문서다. 일차별 상세 문서와 역할이 다르므로 그대로 보존한다.
+- 기존 `2026-11-19_검사 이력 API 구현.md`는 검사 이력 API의 종합 요약 문서다. 일차별 상세 문서와 역할이 다르므로 그대로 보존한다.
 - 기존 문서, 코드, 오답, 재도전, 당시 진행 상태를 임의로 삭제·이동·덮어쓰지 않는다. 최종 완료 상태는 문서 상단에 별도로 표시한다.
 
 ## Day 완료 시 수행할 절차
@@ -42,7 +42,7 @@
 
 | 일차 | GitHub 상세 기록 | 원문 | 최종 상태 |
 | --- | --- | --- | --- |
-| Day01 | [Java 컬렉션·Iterator 복습](<2026-11-25_Day01_Java 컬렉션·Iterator 복습.md>) | [Notion](https://app.notion.com/p/40c0776638c1817eb4e0e76a6ad81494) | 완료 |
+| Day01 | [Java 컬렉션·Iterator 복습](<2026-11-03_Day01_Java 컬렉션·Iterator 복습.md>) | [Notion](https://app.notion.com/p/40c0776638c1817eb4e0e76a6ad81494) | 완료 |
 | Day02 | [Java Stream API](<2026-11-25_Day02_Java Stream API.md>) | [Notion](https://app.notion.com/p/40c0776638c1816fb1a2c871b2ee5733) | 완료 |
 | Day03 | [Java 예외 처리와 Optional](<2026-11-25_Day03_Java 예외 처리와 Optional.md>) | [Notion](https://app.notion.com/p/40d0776638c181fdbc7fd1e310e44a15) | 완료 |
 | Day04 | [SQL JOIN · GROUP BY · 인덱스](<2026-11-25_Day04_SQL JOIN · GROUP BY · 인덱스.md>) | [Notion](https://app.notion.com/p/40d0776638c181f7932ff84cd83b8dd1) | 완료 |
