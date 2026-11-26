@@ -47,7 +47,7 @@
 | Day03 | [Java 예외 처리와 Optional](<2026-11-05_Day03_Java 예외 처리와 Optional.md>) | [Notion](https://app.notion.com/p/40d0776638c181fdbc7fd1e310e44a15) | 완료 |
 | Day04 | [SQL JOIN · GROUP BY · 인덱스](<2026-11-06_Day04_SQL JOIN · GROUP BY · 인덱스.md>) | [Notion](https://app.notion.com/p/40d0776638c181f7932ff84cd83b8dd1) | 완료 |
 | Day05 | [HTTP · REST API · Git](<2026-11-09_Day05_HTTP · REST API · Git.md>) | [Notion](https://app.notion.com/p/40e0776638c181a3adaee379014a5a29) | 완료 |
-| Day06 | [Spring Boot 프로젝트 구성](<2026-11-25_Day06_Spring Boot 프로젝트 구성.md>) | [Notion](https://app.notion.com/p/40e0776638c1811c86aef826c2b8583a) | 완료 |
+| Day06 | [Spring Boot 프로젝트 구성](<2026-11-10_Day06_Spring Boot 프로젝트 구성.md>) | [Notion](https://app.notion.com/p/40e0776638c1811c86aef826c2b8583a) | 완료 |
 | Day07 | [Day01~06 × SSAFY 강의 연계 심화 복습](<2026-11-25_Day07_Day01~06 × SSAFY 강의 연계 심화 복습.md>) | [Notion](https://app.notion.com/p/4130776638c1815992cdfbca83d1932e) | 완료 |
 | Day08 | [Spring Boot DB 연동 · JPA 기초](<2026-11-25_Day08_Spring Boot DB 연동 · JPA 기초.md>) | [Notion](https://app.notion.com/p/4100776638c18153a6e2fd3abdc07f05) | 완료 |
 | Day09 | [Spring Boot · JPA · H2 프로젝트 구축](<2026-11-25_Day09_Spring Boot · JPA · H2 프로젝트 구축.md>) | [Notion](https://app.notion.com/p/41b0776638c181f5a7a0c871ab7a4d68) | 완료 |
