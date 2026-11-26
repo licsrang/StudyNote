@@ -59,3 +59,4 @@
 | Day15 | [검사 결과 OK·NG 통계 API](<2026-11-23_Day15_검사 결과 OK·NG 통계 API.md>) | [Notion](https://app.notion.com/p/4210776638c1818bab52e95d28549690) | 완료 |
 | Day16 | [Spring Security 기초](<2026-11-24_Day16_Spring Security 기초.md>) | [Notion](https://app.notion.com/p/4220776638c181f99255db96104e032e) | 완료 |
 | Day17 | [Swagger · OpenAPI](<2026-11-25_Day17_Swagger · OpenAPI.md>) | [Notion](https://app.notion.com/p/4230776638c181c5b1ebcebef8b1195c) | 완료 |
+| Day18 | [쿼리 및 인덱스 최적화](<2026-11-26_Day18_쿼리 및 인덱스 최적화.md>) | [Notion](https://app.notion.com/p/4240776638c181a5937ffdceb1ce912e) | 완료 |
