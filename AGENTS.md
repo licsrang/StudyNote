@@ -57,5 +57,5 @@
 | Day13 | [검사 이력 단건 조회 API · Optional · PathVariable](<2026-11-19_Day13_검사 이력 단건 조회 API · Optional · PathVariable.md>) | [Notion](https://app.notion.com/p/41e0776638c181b086e0d7f77e6f2c13) | 완료 |
 | Day14 | [검사 이력 페이징 · 정렬 API](<2026-11-20_Day14_검사 이력 페이징 · 정렬 API.md>) | [Notion](https://app.notion.com/p/41e0776638c1819993a5d537fbf46073) | 완료 |
 | Day15 | [검사 결과 OK·NG 통계 API](<2026-11-23_Day15_검사 결과 OK·NG 통계 API.md>) | [Notion](https://app.notion.com/p/4210776638c1818bab52e95d28549690) | 완료 |
-| Day16 | [Spring Security 기초](<2026-11-25_Day16_Spring Security 기초.md>) | [Notion](https://app.notion.com/p/4220776638c181f99255db96104e032e) | 완료 |
+| Day16 | [Spring Security 기초](<2026-11-24_Day16_Spring Security 기초.md>) | [Notion](https://app.notion.com/p/4220776638c181f99255db96104e032e) | 완료 |
 | Day17 | [Swagger · OpenAPI](<2026-11-25_Day17_Swagger · OpenAPI.md>) | [Notion](https://app.notion.com/p/4230776638c181c5b1ebcebef8b1195c) | 완료 |
