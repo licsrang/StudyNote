@@ -53,7 +53,7 @@
 | Day09 | [Spring Boot · JPA · H2 프로젝트 구축](<2026-11-13_Day09_Spring Boot · JPA · H2 프로젝트 구축.md>) | [Notion](https://app.notion.com/p/41b0776638c181f5a7a0c871ab7a4d68) | 완료 |
 | Day10 | [REST API 조회 · Service · Controller · 코딩 복습](<2026-11-16_Day10_REST API 조회 · Service · Controller · 코딩 복습.md>) | [Notion](https://app.notion.com/p/41b0776638c181109d43e707b990e6c2) | 완료 |
 | Day11 | [POST API · 검사 이력 등록](<2026-11-17_Day11_POST API · 검사 이력 등록.md>) | [Notion](https://app.notion.com/p/41b0776638c181238654ee450f813699) | 완료 |
-| Day12 | [검사 이력 검색 API · Spring Data JPA](<2026-11-25_Day12_검사 이력 검색 API · Spring Data JPA.md>) | [Notion](https://app.notion.com/p/41d0776638c181a6870cc5e8f4f2e3f0) | 완료 |
+| Day12 | [검사 이력 검색 API · Spring Data JPA](<2026-11-18_Day12_검사 이력 검색 API · Spring Data JPA.md>) | [Notion](https://app.notion.com/p/41d0776638c181a6870cc5e8f4f2e3f0) | 완료 |
 | Day13 | [검사 이력 단건 조회 API · Optional · PathVariable](<2026-11-25_Day13_검사 이력 단건 조회 API · Optional · PathVariable.md>) | [Notion](https://app.notion.com/p/41e0776638c181b086e0d7f77e6f2c13) | 완료 |
 | Day14 | [검사 이력 페이징 · 정렬 API](<2026-11-25_Day14_검사 이력 페이징 · 정렬 API.md>) | [Notion](https://app.notion.com/p/41e0776638c1819993a5d537fbf46073) | 완료 |
 | Day15 | [검사 결과 OK·NG 통계 API](<2026-11-25_Day15_검사 결과 OK·NG 통계 API.md>) | [Notion](https://app.notion.com/p/4210776638c1818bab52e95d28549690) | 완료 |
