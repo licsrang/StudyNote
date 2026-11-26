@@ -44,7 +44,7 @@
 | --- | --- | --- | --- |
 | Day01 | [Java 컬렉션·Iterator 복습](<2026-11-03_Day01_Java 컬렉션·Iterator 복습.md>) | [Notion](https://app.notion.com/p/40c0776638c1817eb4e0e76a6ad81494) | 완료 |
 | Day02 | [Java Stream API](<2026-11-04_Day02_Java Stream API.md>) | [Notion](https://app.notion.com/p/40c0776638c1816fb1a2c871b2ee5733) | 완료 |
-| Day03 | [Java 예외 처리와 Optional](<2026-11-25_Day03_Java 예외 처리와 Optional.md>) | [Notion](https://app.notion.com/p/40d0776638c181fdbc7fd1e310e44a15) | 완료 |
+| Day03 | [Java 예외 처리와 Optional](<2026-11-05_Day03_Java 예외 처리와 Optional.md>) | [Notion](https://app.notion.com/p/40d0776638c181fdbc7fd1e310e44a15) | 완료 |
 | Day04 | [SQL JOIN · GROUP BY · 인덱스](<2026-11-25_Day04_SQL JOIN · GROUP BY · 인덱스.md>) | [Notion](https://app.notion.com/p/40d0776638c181f7932ff84cd83b8dd1) | 완료 |
 | Day05 | [HTTP · REST API · Git](<2026-11-25_Day05_HTTP · REST API · Git.md>) | [Notion](https://app.notion.com/p/40e0776638c181a3adaee379014a5a29) | 완료 |
 | Day06 | [Spring Boot 프로젝트 구성](<2026-11-25_Day06_Spring Boot 프로젝트 구성.md>) | [Notion](https://app.notion.com/p/40e0776638c1811c86aef826c2b8583a) | 완료 |
