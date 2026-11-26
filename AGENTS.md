@@ -51,7 +51,7 @@
 | Day07 | [Day01~06 × SSAFY 강의 연계 심화 복습](<2026-11-11_Day07_Day01~06 × SSAFY 강의 연계 심화 복습.md>) | [Notion](https://app.notion.com/p/4130776638c1815992cdfbca83d1932e) | 완료 |
 | Day08 | [Spring Boot DB 연동 · JPA 기초](<2026-11-12_Day08_Spring Boot DB 연동 · JPA 기초.md>) | [Notion](https://app.notion.com/p/4100776638c18153a6e2fd3abdc07f05) | 완료 |
 | Day09 | [Spring Boot · JPA · H2 프로젝트 구축](<2026-11-13_Day09_Spring Boot · JPA · H2 프로젝트 구축.md>) | [Notion](https://app.notion.com/p/41b0776638c181f5a7a0c871ab7a4d68) | 완료 |
-| Day10 | [REST API 조회 · Service · Controller · 코딩 복습](<2026-11-25_Day10_REST API 조회 · Service · Controller · 코딩 복습.md>) | [Notion](https://app.notion.com/p/41b0776638c181109d43e707b990e6c2) | 완료 |
+| Day10 | [REST API 조회 · Service · Controller · 코딩 복습](<2026-11-16_Day10_REST API 조회 · Service · Controller · 코딩 복습.md>) | [Notion](https://app.notion.com/p/41b0776638c181109d43e707b990e6c2) | 완료 |
 | Day11 | [POST API · 검사 이력 등록](<2026-11-25_Day11_POST API · 검사 이력 등록.md>) | [Notion](https://app.notion.com/p/41b0776638c181238654ee450f813699) | 완료 |
 | Day12 | [검사 이력 검색 API · Spring Data JPA](<2026-11-25_Day12_검사 이력 검색 API · Spring Data JPA.md>) | [Notion](https://app.notion.com/p/41d0776638c181a6870cc5e8f4f2e3f0) | 완료 |
 | Day13 | [검사 이력 단건 조회 API · Optional · PathVariable](<2026-11-25_Day13_검사 이력 단건 조회 API · Optional · PathVariable.md>) | [Notion](https://app.notion.com/p/41e0776638c181b086e0d7f77e6f2c13) | 완료 |
