@@ -5,10 +5,10 @@
 ## 원본과 저장 구조
 
 - 상세 학습·답안·채점의 원본은 [Notion 31일 취업준비](https://app.notion.com/p/40c0776638c181cbb6f5c220d5f6a555)이며, GitHub에는 Markdown 기록을 남긴다.
-- 기존 루트 파일 구조를 유지한다. 학습 파일은 `YYYY-MM-DD_DayNN_주제.md`로 루트에 추가한다. 파일명 날짜는 일차별 기록 날짜이며, Day18을 `2026-11-26`으로 두고 Day 번호에 따라 평일 단위로 계산한다. 실제 학습 날짜는 본문에 원문 기준으로 기록한다.
+- 학습 파일은 `백엔드 구현/YYYY-MM-DD_DayNN_주제.md`로 추가한다. 백준 풀이 파일은 `백준/`에 추가한다. 파일명 날짜는 일차별 기록 날짜이며, Day18을 `2026-11-26`으로 두고 Day 번호에 따라 평일 단위로 계산한다. 실제 학습 날짜는 본문에 원문 기준으로 기록한다.
 - 같은 Day가 이미 있으면 파일명과 경로를 유지하고 해당 파일만 최소 수정한다. 동일 Day의 새 파일을 중복 생성하지 않는다.
 - Day07은 SSAFY 연계 심화 복습, Day08은 기존 Day07의 DB/JPA 과정이다. 현재 31일 과정 번호를 기준으로 매칭한다.
-- 기존 `2026-11-19_검사 이력 API 구현.md`는 검사 이력 API의 종합 요약 문서다. 일차별 상세 문서와 역할이 다르므로 그대로 보존한다.
+- `백엔드 구현/2026-11-19_검사 이력 API 구현.md`는 검사 이력 API의 종합 요약 문서다. 일차별 상세 문서와 역할이 다르므로 그대로 보존한다.
 - 기존 문서, 코드, 오답, 재도전, 당시 진행 상태를 임의로 삭제·이동·덮어쓰지 않는다. 최종 완료 상태는 문서 상단에 별도로 표시한다.
 
 ## Day 완료 시 수행할 절차
@@ -42,21 +42,21 @@
 
 | 일차 | GitHub 상세 기록 | 원문 | 최종 상태 |
 | --- | --- | --- | --- |
-| Day01 | [Java 컬렉션·Iterator 복습](<2026-11-03_Day01_Java 컬렉션·Iterator 복습.md>) | [Notion](https://app.notion.com/p/40c0776638c1817eb4e0e76a6ad81494) | 완료 |
-| Day02 | [Java Stream API](<2026-11-04_Day02_Java Stream API.md>) | [Notion](https://app.notion.com/p/40c0776638c1816fb1a2c871b2ee5733) | 완료 |
-| Day03 | [Java 예외 처리와 Optional](<2026-11-05_Day03_Java 예외 처리와 Optional.md>) | [Notion](https://app.notion.com/p/40d0776638c181fdbc7fd1e310e44a15) | 완료 |
-| Day04 | [SQL JOIN · GROUP BY · 인덱스](<2026-11-06_Day04_SQL JOIN · GROUP BY · 인덱스.md>) | [Notion](https://app.notion.com/p/40d0776638c181f7932ff84cd83b8dd1) | 완료 |
-| Day05 | [HTTP · REST API · Git](<2026-11-09_Day05_HTTP · REST API · Git.md>) | [Notion](https://app.notion.com/p/40e0776638c181a3adaee379014a5a29) | 완료 |
-| Day06 | [Spring Boot 프로젝트 구성](<2026-11-10_Day06_Spring Boot 프로젝트 구성.md>) | [Notion](https://app.notion.com/p/40e0776638c1811c86aef826c2b8583a) | 완료 |
-| Day07 | [Day01~06 × SSAFY 강의 연계 심화 복습](<2026-11-11_Day07_Day01~06 × SSAFY 강의 연계 심화 복습.md>) | [Notion](https://app.notion.com/p/4130776638c1815992cdfbca83d1932e) | 완료 |
-| Day08 | [Spring Boot DB 연동 · JPA 기초](<2026-11-12_Day08_Spring Boot DB 연동 · JPA 기초.md>) | [Notion](https://app.notion.com/p/4100776638c18153a6e2fd3abdc07f05) | 완료 |
-| Day09 | [Spring Boot · JPA · H2 프로젝트 구축](<2026-11-13_Day09_Spring Boot · JPA · H2 프로젝트 구축.md>) | [Notion](https://app.notion.com/p/41b0776638c181f5a7a0c871ab7a4d68) | 완료 |
-| Day10 | [REST API 조회 · Service · Controller · 코딩 복습](<2026-11-16_Day10_REST API 조회 · Service · Controller · 코딩 복습.md>) | [Notion](https://app.notion.com/p/41b0776638c181109d43e707b990e6c2) | 완료 |
-| Day11 | [POST API · 검사 이력 등록](<2026-11-17_Day11_POST API · 검사 이력 등록.md>) | [Notion](https://app.notion.com/p/41b0776638c181238654ee450f813699) | 완료 |
-| Day12 | [검사 이력 검색 API · Spring Data JPA](<2026-11-18_Day12_검사 이력 검색 API · Spring Data JPA.md>) | [Notion](https://app.notion.com/p/41d0776638c181a6870cc5e8f4f2e3f0) | 완료 |
-| Day13 | [검사 이력 단건 조회 API · Optional · PathVariable](<2026-11-19_Day13_검사 이력 단건 조회 API · Optional · PathVariable.md>) | [Notion](https://app.notion.com/p/41e0776638c181b086e0d7f77e6f2c13) | 완료 |
-| Day14 | [검사 이력 페이징 · 정렬 API](<2026-11-20_Day14_검사 이력 페이징 · 정렬 API.md>) | [Notion](https://app.notion.com/p/41e0776638c1819993a5d537fbf46073) | 완료 |
-| Day15 | [검사 결과 OK·NG 통계 API](<2026-11-23_Day15_검사 결과 OK·NG 통계 API.md>) | [Notion](https://app.notion.com/p/4210776638c1818bab52e95d28549690) | 완료 |
-| Day16 | [Spring Security 기초](<2026-11-24_Day16_Spring Security 기초.md>) | [Notion](https://app.notion.com/p/4220776638c181f99255db96104e032e) | 완료 |
-| Day17 | [Swagger · OpenAPI](<2026-11-25_Day17_Swagger · OpenAPI.md>) | [Notion](https://app.notion.com/p/4230776638c181c5b1ebcebef8b1195c) | 완료 |
-| Day18 | [쿼리 및 인덱스 최적화](<2026-11-26_Day18_쿼리 및 인덱스 최적화.md>) | [Notion](https://app.notion.com/p/4240776638c181a5937ffdceb1ce912e) | 완료 |
+| Day01 | [Java 컬렉션·Iterator 복습](<백엔드 구현/2026-11-03_Day01_Java 컬렉션·Iterator 복습.md>) | [Notion](https://app.notion.com/p/40c0776638c1817eb4e0e76a6ad81494) | 완료 |
+| Day02 | [Java Stream API](<백엔드 구현/2026-11-04_Day02_Java Stream API.md>) | [Notion](https://app.notion.com/p/40c0776638c1816fb1a2c871b2ee5733) | 완료 |
+| Day03 | [Java 예외 처리와 Optional](<백엔드 구현/2026-11-05_Day03_Java 예외 처리와 Optional.md>) | [Notion](https://app.notion.com/p/40d0776638c181fdbc7fd1e310e44a15) | 완료 |
+| Day04 | [SQL JOIN · GROUP BY · 인덱스](<백엔드 구현/2026-11-06_Day04_SQL JOIN · GROUP BY · 인덱스.md>) | [Notion](https://app.notion.com/p/40d0776638c181f7932ff84cd83b8dd1) | 완료 |
+| Day05 | [HTTP · REST API · Git](<백엔드 구현/2026-11-09_Day05_HTTP · REST API · Git.md>) | [Notion](https://app.notion.com/p/40e0776638c181a3adaee379014a5a29) | 완료 |
+| Day06 | [Spring Boot 프로젝트 구성](<백엔드 구현/2026-11-10_Day06_Spring Boot 프로젝트 구성.md>) | [Notion](https://app.notion.com/p/40e0776638c1811c86aef826c2b8583a) | 완료 |
+| Day07 | [Day01~06 × SSAFY 강의 연계 심화 복습](<백엔드 구현/2026-11-11_Day07_Day01~06 × SSAFY 강의 연계 심화 복습.md>) | [Notion](https://app.notion.com/p/4130776638c1815992cdfbca83d1932e) | 완료 |
+| Day08 | [Spring Boot DB 연동 · JPA 기초](<백엔드 구현/2026-11-12_Day08_Spring Boot DB 연동 · JPA 기초.md>) | [Notion](https://app.notion.com/p/4100776638c18153a6e2fd3abdc07f05) | 완료 |
+| Day09 | [Spring Boot · JPA · H2 프로젝트 구축](<백엔드 구현/2026-11-13_Day09_Spring Boot · JPA · H2 프로젝트 구축.md>) | [Notion](https://app.notion.com/p/41b0776638c181f5a7a0c871ab7a4d68) | 완료 |
+| Day10 | [REST API 조회 · Service · Controller · 코딩 복습](<백엔드 구현/2026-11-16_Day10_REST API 조회 · Service · Controller · 코딩 복습.md>) | [Notion](https://app.notion.com/p/41b0776638c181109d43e707b990e6c2) | 완료 |
+| Day11 | [POST API · 검사 이력 등록](<백엔드 구현/2026-11-17_Day11_POST API · 검사 이력 등록.md>) | [Notion](https://app.notion.com/p/41b0776638c181238654ee450f813699) | 완료 |
+| Day12 | [검사 이력 검색 API · Spring Data JPA](<백엔드 구현/2026-11-18_Day12_검사 이력 검색 API · Spring Data JPA.md>) | [Notion](https://app.notion.com/p/41d0776638c181a6870cc5e8f4f2e3f0) | 완료 |
+| Day13 | [검사 이력 단건 조회 API · Optional · PathVariable](<백엔드 구현/2026-11-19_Day13_검사 이력 단건 조회 API · Optional · PathVariable.md>) | [Notion](https://app.notion.com/p/41e0776638c181b086e0d7f77e6f2c13) | 완료 |
+| Day14 | [검사 이력 페이징 · 정렬 API](<백엔드 구현/2026-11-20_Day14_검사 이력 페이징 · 정렬 API.md>) | [Notion](https://app.notion.com/p/41e0776638c1819993a5d537fbf46073) | 완료 |
+| Day15 | [검사 결과 OK·NG 통계 API](<백엔드 구현/2026-11-23_Day15_검사 결과 OK·NG 통계 API.md>) | [Notion](https://app.notion.com/p/4210776638c1818bab52e95d28549690) | 완료 |
+| Day16 | [Spring Security 기초](<백엔드 구현/2026-11-24_Day16_Spring Security 기초.md>) | [Notion](https://app.notion.com/p/4220776638c181f99255db96104e032e) | 완료 |
+| Day17 | [Swagger · OpenAPI](<백엔드 구현/2026-11-25_Day17_Swagger · OpenAPI.md>) | [Notion](https://app.notion.com/p/4230776638c181c5b1ebcebef8b1195c) | 완료 |
+| Day18 | [쿼리 및 인덱스 최적화](<백엔드 구현/2026-11-26_Day18_쿼리 및 인덱스 최적화.md>) | [Notion](https://app.notion.com/p/4240776638c181a5937ffdceb1ce912e) | 완료 |
