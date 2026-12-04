@@ -2,7 +2,7 @@ import java.io.*;
 import java.math.BigInteger;
 import java.util.*;
 
-public class 백준_1036 {
+public class Baekjoon1036_Base36 {
 	public static void main(String[] args) throws IOException {
 		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 		int n = Integer.parseInt(br.readLine());
